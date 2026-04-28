@@ -1,0 +1,54 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* HERO SECTION */
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Clean background */
+  background: linear-gradient(to right, #e0f7ff, #ffffff);
+  text-align: center;
+  padding: 20px;
+}
+
+.content h1 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.content p {
+  font-size: 18px;
+  margin-bottom: 25px;
+  color: #555;
+}
+
+/* CTA BUTTON */
+.cta-btn {
+  padding: 14px 35px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  color: white;
+
+  cursor: pointer;
+  display: inline-block;
+
+  /* Smooth animation */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* 🔥 HOVER EFFECT (EXACT TASK) */
+.cta-btn:hover {
+  transform: scale(1.15) rotate(-4deg) translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
